@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend_flask/venv/
+backend_flask/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Build output
+dist/
+
+# Netlify local state
+.netlify/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Local SQLite database
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+
+# macOS
+.DS_Store
